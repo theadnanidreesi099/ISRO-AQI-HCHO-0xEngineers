@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+*.env.local
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Data (never commit large files)
+data/raw/
+data/processed/
+data/cache/
+data/models/*.pkl
+data/models/*.json
+data/models/*.keras
+data/models/mlflow.db
+data/models/mlruns/
+data/sample/*.parquet
+
+# Docker
+.docker/
+
+# MLflow
+mlruns/
+
+# Secrets
+*.pem
+*.key
+gee_credentials.json
+service_account*.json
+
+# Logs
+*.log
+logs/
+
+frontend/test-results/
+playwright-report/
